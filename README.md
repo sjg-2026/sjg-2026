@@ -71,12 +71,12 @@ The code for these projects is private. The sites and pages linked here are open
 
 ## Copyright and disclaimer
 
-<sub>© 2026 SJG. All rights reserved. Please ask before copying, republishing or selling it. Third-party names, trademarks and materials belong to their owners.</sub>
-
-<sub>This is a personal project. It is not affiliated with, sponsored by or endorsed by my employer, and any views are my own. It is provided "as is", without warranty of any kind.</sub>
-
-<sub>**Other people's work:** My copyright covers only what I made. Open-source code, fonts, templates and ideas I borrowed belong to their creators and stay under their own licenses, which come first for those parts.</sub>
-
-<sub>**Credits:** The campus grew from [Tristen O'Brien's AI Village tutorial](https://tristenobrien.ai). The newspaper started from a template package written for Grok. The projects also use Chart.js, Mermaid and three.js (all MIT) and open-licensed fonts.</sub>
-
-<sub>**Removal requests:** If something here is yours or shouldn't be here, please [open an issue](https://github.com/sjg-2026/sjg-2026/issues). Say what it is and where it appears. I'll review it promptly and remove or credit it where appropriate.</sub>
+> © 2026 SJG. All rights reserved. Please ask before copying, republishing or selling it. Third-party names, trademarks and materials belong to their owners.
+>
+> This is a personal project. It is not affiliated with, sponsored by or endorsed by my employer, and any views are my own. It is provided "as is", without warranty of any kind.
+>
+> **Other people's work:** My copyright covers only what I made. Open-source code, fonts, templates and ideas I borrowed belong to their creators and stay under their own licenses, which come first for those parts.
+>
+> **Credits:** The campus grew from [Tristen O'Brien's AI Village tutorial](https://tristenobrien.ai). The newspaper started from a template package written for Grok. The projects also use Chart.js, Mermaid and three.js (all MIT) and open-licensed fonts.
+>
+> **Removal requests:** If something here is yours or shouldn't be here, please [open an issue](https://github.com/sjg-2026/sjg-2026/issues). Say what it is and where it appears. I'll review it promptly and remove or credit it where appropriate.
