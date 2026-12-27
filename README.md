@@ -77,6 +77,6 @@ The code for these projects is private. The sites and pages linked here are open
 >
 > **Other people's work:** My copyright covers only what I made. Open-source code, fonts, templates and ideas I borrowed belong to their creators and stay under their own licenses, which come first for those parts.
 >
-> **Credits:** The campus grew from [Tristen O'Brien's AI Village tutorial](https://tristenobrien.ai). The newspaper started from a template package written for Grok. The projects also use Chart.js, Mermaid and three.js (all MIT) and open-licensed fonts.
+> **Credits:** The campus grew from [Tristen O'Brien's AI Village tutorial](https://tristenobrien.ai). The newspaper started from [Karen X. Cheng's Morning Newspaper](https://newspaper.karenx.com/), a Grok Bot template. The concept for its two games is my own. The projects also use Chart.js, Mermaid and three.js (all MIT) and open-licensed fonts.
 >
 > **Removal requests:** If something here is yours or shouldn't be here, please [open an issue](https://github.com/sjg-2026/sjg-2026/issues). Say what it is and where it appears. I'll review it promptly and remove or credit it where appropriate.

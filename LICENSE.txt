@@ -10,9 +10,10 @@ templates and ideas I borrowed belong to their creators and stay under their own
 licenses, which come first for those parts.
 
 Credits: The campus grew from Tristen O'Brien's AI Village tutorial
-(https://tristenobrien.ai). The newspaper started from a template package written
-for Grok. The projects also use Chart.js, Mermaid and three.js (all MIT) and
-open-licensed fonts.
+(https://tristenobrien.ai). The newspaper started from Karen X. Cheng's
+Morning Newspaper, a Grok Bot template (https://newspaper.karenx.com/). The
+concept for its two games is my own. The projects also use Chart.js, Mermaid and
+three.js (all MIT) and open-licensed fonts.
 
 Removal requests: if something here is yours or shouldn't be here, please open an issue
 at https://github.com/sjg-2026/sjg-2026/issues. Say what it is and where it appears. It
