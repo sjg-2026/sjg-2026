@@ -10,48 +10,48 @@ I'm also a teacher, so I explain how things work in plain language, including wh
 
 <table>
 <tr>
-<td width="50%" valign="top">
+<td width="50%" valign="top" align="center">
 <p align="center"><a href="https://sjg-2026.github.io/virtual-university-demo/"><img src="images/virtual-university.png" alt="Picture of Virtual University Demo" width="86%"></a></p>
 <b><a href="https://sjg-2026.github.io/virtual-university-demo/">Virtual University Demo</a></b><br>
 A walkable pixel-art campus for online students, with scripted guides and AI-made art.<br><a href="https://sjg-2026.github.io/virtual-university-demo/">Try it</a>
 </td>
-<td width="50%" valign="top">
+<td width="50%" valign="top" align="center">
 <p align="center"><a href="https://github.com/sjg-2026/sjg-2026/blob/main/projects/daily-newspaper.md"><img src="images/daily-newspaper.png" alt="Picture of Daily Newspaper" width="86%"></a></p>
 <b><a href="https://github.com/sjg-2026/sjg-2026/blob/main/projects/daily-newspaper.md">Daily Newspaper</a></b><br>
 A printed morning paper made by an AI agent, with a Mac app and two games built from its headlines.<br><a href="https://github.com/sjg-2026/sjg-2026/blob/main/projects/daily-newspaper.md">See it</a>
 </td>
 </tr>
 <tr>
-<td width="50%" valign="top">
+<td width="50%" valign="top" align="center">
 <p align="center"><a href="https://github.com/sjg-2026/sjg-2026/blob/main/projects/browser-extensions.md#tidy-claude"><img src="images/tidy-claude.png" alt="Picture of tidy-claude" width="86%"></a></p>
 <b><a href="https://github.com/sjg-2026/sjg-2026/blob/main/projects/browser-extensions.md#tidy-claude">tidy-claude</a></b><br>
 Sorts claude.ai lists A to Z, hides retired items and groups pages by project.<br><b>Chrome and Safari</b>
 </td>
-<td width="50%" valign="top">
+<td width="50%" valign="top" align="center">
 <p align="center"><a href="https://github.com/sjg-2026/sjg-2026/blob/main/projects/browser-extensions.md#tidy-qbo"><img src="images/tidy-qbo.png" alt="Picture of tidy-qbo" width="86%"></a></p>
 <b><a href="https://github.com/sjg-2026/sjg-2026/blob/main/projects/browser-extensions.md#tidy-qbo">tidy-qbo</a></b><br>
 Gives QuickBooks Online small account cards and one button bar on every page.<br><b>Chrome and Safari</b>
 </td>
 </tr>
 <tr>
-<td width="50%" valign="top">
+<td width="50%" valign="top" align="center">
 <p align="center"><a href="https://github.com/sjg-2026/sjg-2026/blob/main/projects/browser-extensions.md#tidy-x-money"><img src="images/tidy-x-money.png" alt="Picture of tidy-x-money" width="86%"></a></p>
 <b><a href="https://github.com/sjg-2026/sjg-2026/blob/main/projects/browser-extensions.md#tidy-x-money">tidy-x-money</a></b><br>
 Shows X Money activity as a bank statement with deposits, debits and totals.<br><b>Chrome and Safari</b>
 </td>
-<td width="50%" valign="top">
+<td width="50%" valign="top" align="center">
 <p align="center"><a href="https://sjg-2026.github.io/ms-in-artificial-intelligence/"><img src="images/ms-applied-ai.png" alt="Picture of MS in Applied AI" width="86%"></a></p>
 <b><a href="https://sjg-2026.github.io/ms-in-artificial-intelligence/">MS in Applied AI</a></b><br>
 A dashboard of my degree: courses, skills and class papers.<br><a href="https://sjg-2026.github.io/ms-in-artificial-intelligence/">View it</a>
 </td>
 </tr>
 <tr>
-<td width="50%" valign="top">
+<td width="50%" valign="top" align="center">
 <p align="center"><a href="https://sjg-2026.github.io/ut-decision-science-ai/"><img src="images/decision-science.png" alt="Picture of Decision Science &amp; AI" width="86%"></a></p>
 <b><a href="https://sjg-2026.github.io/ut-decision-science-ai/">Decision Science &amp; AI</a></b><br>
 My notes from the UT Austin program, from neural networks to RAG.<br><a href="https://sjg-2026.github.io/ut-decision-science-ai/">View it</a>
 </td>
-<td width="50%" valign="top">
+<td width="50%" valign="top" align="center">
 <p align="center"><a href="https://sjg-2026.github.io/courage-under-fire/"><img src="images/courage-under-fire.png" alt="Picture of Courage Under Fire" width="86%"></a></p>
 <b><a href="https://sjg-2026.github.io/courage-under-fire/">Courage Under Fire</a></b><br>
 Leadership lessons from Admiral Stockdale's 1993 speech. Not an AI project.<br><a href="https://sjg-2026.github.io/courage-under-fire/">View it</a>
