@@ -23,6 +23,18 @@ A printed morning paper made by an AI agent, with a Mac app and two games built 
 </tr>
 <tr>
 <td width="50%" valign="top" align="center">
+<p align="center"><a href="https://sjg-2026.github.io/ut-decision-science-ai/"><img src="images/decision-science.png" alt="Picture of Decision Science &amp; AI" width="86%"></a></p>
+<b><a href="https://sjg-2026.github.io/ut-decision-science-ai/">Decision Science &amp; AI</a></b><br>
+My notes from the UT Austin program, from neural networks to RAG.<br><a href="https://sjg-2026.github.io/ut-decision-science-ai/">View it</a>
+</td>
+<td width="50%" valign="top" align="center">
+<p align="center"><a href="https://sjg-2026.github.io/courage-under-fire/"><img src="images/courage-under-fire.png" alt="Picture of Courage Under Fire" width="86%"></a></p>
+<b><a href="https://sjg-2026.github.io/courage-under-fire/">Courage Under Fire</a></b><br>
+Leadership lessons from Admiral Stockdale's 1993 speech. Not an AI project.<br><a href="https://sjg-2026.github.io/courage-under-fire/">View it</a>
+</td>
+</tr>
+<tr>
+<td width="50%" valign="top" align="center">
 <p align="center"><a href="https://github.com/sjg-2026/sjg-2026/blob/main/projects/browser-extensions.md#tidy-claude"><img src="images/tidy-claude.png" alt="Picture of tidy-claude" width="86%"></a></p>
 <b><a href="https://github.com/sjg-2026/sjg-2026/blob/main/projects/browser-extensions.md#tidy-claude">tidy-claude</a></b><br>
 Sorts claude.ai lists A to Z, hides retired items and groups pages by project.<br><b>Chrome and Safari</b>
@@ -43,18 +55,6 @@ Shows X Money activity as a bank statement with deposits, debits and totals.<br>
 <p align="center"><a href="https://sjg-2026.github.io/ms-in-artificial-intelligence/"><img src="images/ms-applied-ai.png" alt="Picture of MS in Applied AI" width="86%"></a></p>
 <b><a href="https://sjg-2026.github.io/ms-in-artificial-intelligence/">MS in Applied AI</a></b><br>
 A dashboard of my degree: courses, skills and class papers.<br><a href="https://sjg-2026.github.io/ms-in-artificial-intelligence/">View it</a>
-</td>
-</tr>
-<tr>
-<td width="50%" valign="top" align="center">
-<p align="center"><a href="https://sjg-2026.github.io/ut-decision-science-ai/"><img src="images/decision-science.png" alt="Picture of Decision Science &amp; AI" width="86%"></a></p>
-<b><a href="https://sjg-2026.github.io/ut-decision-science-ai/">Decision Science &amp; AI</a></b><br>
-My notes from the UT Austin program, from neural networks to RAG.<br><a href="https://sjg-2026.github.io/ut-decision-science-ai/">View it</a>
-</td>
-<td width="50%" valign="top" align="center">
-<p align="center"><a href="https://sjg-2026.github.io/courage-under-fire/"><img src="images/courage-under-fire.png" alt="Picture of Courage Under Fire" width="86%"></a></p>
-<b><a href="https://sjg-2026.github.io/courage-under-fire/">Courage Under Fire</a></b><br>
-Leadership lessons from Admiral Stockdale's 1993 speech. Not an AI project.<br><a href="https://sjg-2026.github.io/courage-under-fire/">View it</a>
 </td>
 </tr>
 </table>
